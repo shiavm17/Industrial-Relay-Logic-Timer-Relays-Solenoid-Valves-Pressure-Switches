@@ -79,5 +79,6 @@ This project demonstrates how complex industrial automation can be achieved with
 - phase 3
 
 ## 🛠️ Contact me 
-- Email: shivamchaturvedi.in@gmail.com . 23ev3025@rgipt.ac.in
+1. **Email:** shivamchaturvedi.in@gmail.com . 23ev3025@rgipt.ac.in
+2. **My Linkedin:** https://www.linkedin.com/in/shivam-rgipt/
 
